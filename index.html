@@ -42,15 +42,90 @@ main{width:min(100%,480px);text-align:center}.eyebrow{letter-spacing:.18em;font-
     <p class="sub">Our story doesn't have to be perfect. I just hope we keep making it ours, one day at a time.</p>
     <div class="eyebrow">HAPPY ANNIVERSARY, MY PENDEK</div>
     <p class="small">With love, always. ❤️</p>
+ <button id="galleryBtn">SEE OUR MEMORIES ❤️</button>
   </section>
+
+<section id="gallery" class="panel hidden">
+  <div class="eyebrow">OUR LITTLE UNIVERSE ❤️</div>
+  <div class="heart">💕</div>
+  <h2 class="end">Our Beautiful Memories</h2>
+  <p class="sub">13 little pieces of our story. Every moment with you means everything.</p>
+
+  <h3>📸 Our Moments Together</h3>
+
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;text-align:left;">
+
+    <div>
+      <img src="memories/IMG-20261230-WA0013.jpg" style="width:100%;border-radius:14px;">
+      <p>Our favourite memories ❤️</p>
+    </div>
+    <div>
+      <img src="memories/IMG-20261230-WA0014.jpg" style="width:100%;border-radius:14px;">
+      <p>A little moment with you 💗</p>
+    </div>
+    <div>
+      <img src="memories/IMG-20261230-WA0015.jpg" style="width:100%;border-radius:14px;">
+      <p>Another beautiful day</p>
+    </div>
+    <div>
+      <img src="memories/IMG-20261230-WA0016.jpg" style="width:100%;border-radius:14px;">
+      <p>Forever in my heart</p>
+    </div>
+    <div>
+      <img src="memories/IMG-20261230-WA0017.jpg" style="width:100%;border-radius:14px;">
+      <p>Moments worth keeping</p>
+    </div>
+    <div>
+      <img src="memories/IMG-20261230-WA0018.jpg" style="width:100%;border-radius:14px;">
+      <p>You make life sweeter</p>
+    </div>
+    <div>
+      <img src="memories/IMG-20261230-WA0019.jpg" style="width:100%;border-radius:14px;">
+      <p>Just us, always</p>
+    </div>
+    <div>
+      <img src="memories/IMG-20261230-WA0020.jpg" style="width:100%;border-radius:14px;">
+      <p>My favourite person</p>
+    </div>
+    <div>
+      <img src="memories/IMG-20261230-WA0032.jpg" style="width:100%;border-radius:14px;">
+      <p>One for the memories</p>
+    </div>
+    <div>
+      <img src="memories/IMG-20261230-WA0033.jpg" style="width:100%;border-radius:14px;">
+      <p>Through every chapter</p>
+    </div>
+    <div style="grid-column:1 / -1;">
+      <img src="memories/IMG-20261230-WA0034.jpg" style="width:100%;border-radius:14px;">
+      <p>And many more memories to come ❤️</p>
+    </div>
+
+  </div>
+
+  <h3 style="margin-top:35px;">🎬 Our Little Movies</h3>
+
+  <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;margin-bottom:12px;">
+    <source src="memories/VID-20261230-WA0039.mp4" type="video/mp4">
+  </video>
+  <p>Our special moments ❤️</p>
+
+  <video controls playsinline preload="metadata" style="width:100%;border-radius:14px;">
+    <source src="memories/VID-20261230-WA0042.mp4" type="video/mp4">
+  </video>
+  <p>Memories I'll always treasure 💗</p>
+
+  <p class="small" style="margin-top:30px;">Four years down, forever to go. ❤️</p>
+</section>
+
 </main>
 <script>
 const tg = window.Telegram?.WebApp;
 tg?.ready();
 tg?.expand();
-const show = id => { ['welcome','message','ending'].forEach(x => document.getElementById(x).classList.toggle('hidden', x !== id)); };
+  const show = id => { ['welcome','message','ending','gallery'].forEach(x => document.getElementById(x).classList.add('hidden'));
 document.getElementById('open').addEventListener('click', () => show('message'));
 document.getElementById('last').addEventListener('click', () => show('ending'));
+                       document.getElementById('galleryBtn').addEventListener('click', () => show('gallery'));
 </script>
 </body>
 </html>
