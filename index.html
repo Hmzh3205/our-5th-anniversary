@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#24101d" />
+<title>Our 4th Anniversary ❤️</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+:root{color-scheme:dark;--bg:#190d16;--panel:#2a1422;--pink:#f47b9d;--soft:#f7d5df;--muted:#cba9b7}
+*{box-sizing:border-box} body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#fff;background:radial-gradient(ellipse at top,#54233e 0%,#24101d 48%,#120a11 100%);display:flex;justify-content:center;align-items:center;padding:22px}
+main{width:min(100%,480px);text-align:center}.eyebrow{letter-spacing:.18em;font-size:.7rem;color:#f5a9bf;font-weight:700}.heart{font-size:2.1rem;margin:14px 0 4px;animation:pulse 1.8s infinite}.hero{font-family:Georgia,serif;font-size:clamp(2.5rem,11vw,4rem);line-height:1.02;margin:8px 0;color:#ffe0e9}.sub{color:#e9c2cf;line-height:1.6;margin:14px auto 24px;max-width:330px}.panel{background:#ffffff0d;border:1px solid #ffffff20;border-radius:24px;padding:24px 20px;box-shadow:0 18px 60px #0005;backdrop-filter:blur(8px)}button{border:0;border-radius:999px;background:linear-gradient(135deg,#ff8eae,#df4d7c);color:white;font-weight:750;letter-spacing:.03em;padding:15px 22px;width:100%;font-size:.95rem;cursor:pointer;box-shadow:0 8px 24px #e75a8740}button:active{transform:scale(.98)}.hidden{display:none}.letter{font-family:Georgia,serif;text-align:left;line-height:1.75;color:#f9e7ed;font-size:1.04rem}.letter p{margin:0 0 15px}.small{font-size:.82rem;color:var(--muted);margin-top:18px}.sparkle{color:#ffb4ca}.end{font-family:Georgia,serif;font-size:1.6rem;color:#ffd6e2;margin:10px 0 18px}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.13)}}
+</style>
+</head>
+<body>
+<main>
+  <section id="welcome" class="panel">
+    <div class="eyebrow">A LITTLE SURPRISE FOR YOU</div>
+    <div class="heart">❤️</div>
+    <h1 class="hero">4 Years<br>With You</h1>
+    <p class="sub">Four years, countless memories, and still more chapters to write.</p>
+    <button id="open">OPEN YOUR SURPRISE ❤️</button>
+    <p class="small">Made with love, especially for my pendek.</p>
+  </section>
+  <section id="message" class="panel hidden">
+    <div class="eyebrow">HAPPY 4TH ANNIVERSARY</div>
+    <div class="heart">💗</div>
+    <h2 class="end">To my pendekkkkk,</h2>
+    <div class="letter">
+      <p>Happy 4th anniversary to us! ❤️</p>
+      <p>4 years already huh? Can't believe we've come this far together. We've shared so many happy moments, silly arguments, misunderstandings and memories that I'll always keep close.</p>
+      <p>I know I'm not a perfect boyfriend, and sometimes I can be annoying as hell HAHAHA. But I'm truly grateful to have you in my life.</p>
+      <p>Thank you for being part of my journey, for your patience, and for staying through the ups and downs. Terima kasih sebab masih ada dengan saya sampai hari ni.</p>
+      <p>I hope we keep growing together, understanding each other better, and creating more memories. Banyak lagi tempat kita nak pergi, benda nak cuba and cerita yang belum kita tulis.</p>
+      <p>No matter how many years pass, I hope we never stop choosing each other. I love you, pendek. ❤️</p>
+    </div>
+    <button id="last">ONE MORE THING... ✨</button>
+  </section>
+  <section id="ending" class="panel hidden">
+    <div class="heart">🥹❤️</div>
+    <h2 class="end">Here's to us.</h2>
+    <p class="sub">Our story doesn't have to be perfect. I just hope we keep making it ours, one day at a time.</p>
+    <div class="eyebrow">HAPPY ANNIVERSARY, MY PENDEK</div>
+    <p class="small">With love, always. ❤️</p>
+  </section>
+</main>
+<script>
+const tg = window.Telegram?.WebApp;
+tg?.ready();
+tg?.expand();
+const show = id => { ['welcome','message','ending'].forEach(x => document.getElementById(x).classList.toggle('hidden', x !== id)); };
+document.getElementById('open').addEventListener('click', () => show('message'));
+document.getElementById('last').addEventListener('click', () => show('ending'));
+</script>
+</body>
+</html>
