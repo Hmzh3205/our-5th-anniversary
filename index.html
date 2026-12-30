@@ -118,14 +118,26 @@ main{width:min(100%,480px);text-align:center}.eyebrow{letter-spacing:.18em;font-
 </section>
 
 </main>
+
 <script>
 const tg = window.Telegram?.WebApp;
 tg?.ready();
 tg?.expand();
-  const show = id => { ['welcome','message','ending','gallery'].forEach(x => document.getElementById(x).classList.add('hidden'));
+
+const show = id => {
+  ['welcome', 'message', 'ending', 'gallery'].forEach(x => {
+    document.getElementById(x).classList.add('hidden');
+  });
+
+  document.getElementById(id).classList.remove('hidden');
+};
+
 document.getElementById('open').addEventListener('click', () => show('message'));
+
 document.getElementById('last').addEventListener('click', () => show('ending'));
-                       document.getElementById('galleryBtn').addEventListener('click', () => show('gallery'));
+
+document.getElementById('galleryBtn').addEventListener('click', () => show('gallery'));
 </script>
+
 </body>
 </html>
